@@ -1,7 +1,7 @@
 # Cost-Aware Task Allocation on Cloud Machines
 
 **Team:** PRs
-**Members:** Dhruv Reddy Sambavaram (BA2025012), Mitanshu Anghan (BA2025002), Saiprathap Reddy (BA2025050)
+**Members:** Dhruv Reddy Sambavaram, Mitanshu Anghan, Saiprathap Reddy
 
 ## 1. Project overview
 
